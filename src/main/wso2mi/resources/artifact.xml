@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<artifacts>
+  <artifact name="resources_datamapper_rg-vision-publication-mapper_rg-vision-publication-mapper_dmc" groupId="com.microintegrator.projects" version="1.0.0" type="registry/resource" serverRole="EnterpriseIntegrator">
+    <item>
+      <file>rg-vision-publication-mapper.dmc</file>
+      <path>/_system/governance/mi-resources/datamapper/rg-vision-publication-mapper</path>
+      <mediaType>text/plain</mediaType>
+      <properties></properties>
+    </item>
+  </artifact>
+  <artifact name="resources_datamapper_rg-vision-publication-mapper_rg-vision-publication-mapper_inputSchema_json" groupId="com.microintegrator.projects" version="1.0.0" type="registry/resource" serverRole="EnterpriseIntegrator">
+    <item>
+      <file>rg-vision-publication-mapper_inputSchema.json</file>
+      <path>/_system/governance/mi-resources/datamapper/rg-vision-publication-mapper</path>
+      <mediaType>text/plain</mediaType>
+      <properties></properties>
+    </item>
+  </artifact>
+  <artifact name="resources_datamapper_rg-vision-publication-mapper_rg-vision-publication-mapper_dmc" groupId="com.microintegrator.projects" version="1.0.0" type="registry/resource" serverRole="EnterpriseIntegrator">
+    <item>
+      <file>rg-vision-publication-mapper.dmc</file>
+      <path>/_system/governance/mi-resources/datamapper/rg-vision-publication-mapper</path>
+      <mediaType>text/plain</mediaType>
+      <properties></properties>
+    </item>
+  </artifact>
+  <artifact name="resources_datamapper_rg-vision-publication-mapper_rg-vision-publication-mapper_outputSchema_json" groupId="com.microintegrator.projects" version="1.0.0" type="registry/resource" serverRole="EnterpriseIntegrator">
+    <item>
+      <file>rg-vision-publication-mapper_outputSchema.json</file>
+      <path>/_system/governance/mi-resources/datamapper/rg-vision-publication-mapper</path>
+      <mediaType>text/plain</mediaType>
+      <properties></properties>
+    </item>
+  </artifact>
+  <artifact name="resources_datamapper_rg-vision-publication-mapper_rg-vision-publication-mapper_inputSchema_json" groupId="com.microintegrator.projects" version="1.0.0" type="registry/resource" serverRole="EnterpriseIntegrator">
+    <item>
+      <file>rg-vision-publication-mapper_inputSchema.json</file>
+      <path>/_system/governance/mi-resources/datamapper/rg-vision-publication-mapper</path>
+      <mediaType>text/plain</mediaType>
+      <properties></properties>
+    </item>
+  </artifact>
+  <artifact name="resources_datamapper_rg-vision-publication-mapper_rg-vision-publication-mapper_outputSchema_json" groupId="com.microintegrator.projects" version="1.0.0" type="registry/resource" serverRole="EnterpriseIntegrator">
+    <item>
+      <file>rg-vision-publication-mapper_outputSchema.json</file>
+      <path>/_system/governance/mi-resources/datamapper/rg-vision-publication-mapper</path>
+      <mediaType>text/plain</mediaType>
+      <properties></properties>
+    </item>
+  </artifact>
+  <artifact name="resources_datamapper_rg-details-data-mapper_rg-details-data-mapper_dmc" groupId="com.microintegrator.projects" version="1.0.0" type="registry/resource" serverRole="EnterpriseIntegrator">
+    <item>
+      <file>rg-details-data-mapper.dmc</file>
+      <path>/_system/governance/mi-resources/datamapper/rg-details-data-mapper</path>
+      <mediaType>text/plain</mediaType>
+      <properties></properties>
+    </item>
+  </artifact>
+  <artifact name="resources_datamapper_rg-details-data-mapper_rg-details-data-mapper_inputSchema_json" groupId="com.microintegrator.projects" version="1.0.0" type="registry/resource" serverRole="EnterpriseIntegrator">
+    <item>
+      <file>rg-details-data-mapper_inputSchema.json</file>
+      <path>/_system/governance/mi-resources/datamapper/rg-details-data-mapper</path>
+      <mediaType>text/plain</mediaType>
+      <properties></properties>
+    </item>
+  </artifact>
+  <artifact name="resources_datamapper_rg-details-data-mapper_rg-details-data-mapper_outputSchema_json" groupId="com.microintegrator.projects" version="1.0.0" type="registry/resource" serverRole="EnterpriseIntegrator">
+    <item>
+      <file>rg-details-data-mapper_outputSchema.json</file>
+      <path>/_system/governance/mi-resources/datamapper/rg-details-data-mapper</path>
+      <mediaType>text/plain</mediaType>
+      <properties/>
+    </item>
+  </artifact>
+</artifacts>
